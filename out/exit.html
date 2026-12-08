@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Levent - exit simulation</title>
+<style>
+ *{box-sizing:border-box}
+ body{margin:0;background:#fbfcfd;color:#101418;font:15px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial}
+ .wrap{max-width:900px;margin:0 auto;padding:44px 24px 80px}
+ h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
+ .sub{color:#5b6570;font-size:13px;margin-bottom:26px}
+ .kpi{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+ .k{flex:1 1 150px;background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:14px 16px}
+ .k b{display:block;font-size:24px;letter-spacing:-.02em}
+ .k span{color:#5b6570;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+ .verdict{background:#a01b1b0d;border:1px solid #a01b1b33;color:#a01b1b;border-radius:8px;padding:12px 16px;font-weight:600;margin-bottom:26px}
+ .two{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+ .card{flex:1 1 260px;background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:16px}
+ .card h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#5b6570}
+ .card .big{font-size:26px;font-weight:700;letter-spacing:-.02em}
+ .card .small{color:#5b6570;font-size:13px}
+ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e3e7ec;border-radius:10px;overflow:hidden;margin-bottom:26px}
+ th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:#5b6570;padding:10px 12px;border-bottom:1px solid #e3e7ec;background:#f7f9fb}
+ td{padding:10px 12px;border-bottom:1px solid #f0f3f6}
+ tr:last-child td{border-bottom:0}
+ td.n{font-variant-numeric:tabular-nums;font-weight:600}
+ h2{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:#5b6570;margin:26px 0 10px}
+ footer{margin-top:34px;color:#5b6570;font-size:12px}
+</style></head><body><div class="wrap">
+ <h1>Levent - exit simulation</h1>
+ <div class="sub">Selling $5.0K into 19 pools. Generated 2026-12-08T05:09:39.509Z.</div>
+ <div class="kpi">
+  <div class="k"><b>$40.2K</b><span>total depth</span></div>
+  <div class="k"><b>$14.9K</b><span>deepest pool (pumpswap)</span></div>
+  <div class="k"><b>19.92%</b><span>cost when split</span></div>
+  <div class="k"><b>$996</b><span>value lost to impact</span></div>
+ </div>
+ <div class="verdict">You cannot exit this size without moving the market hard.</div>
+ <div class="two">
+  <div class="card"><h3>One pool</h3><div class="big">$3.0K</div><div class="small">40.23% cost - you sell into the deepest pool only</div></div>
+  <div class="card"><h3>Split order</h3><div class="big">$4.0K</div><div class="small">19.92% cost - routed across 16 pool(s)</div></div>
+ </div>
+ <h2>Routing</h2>
+ <table><thead><tr><th>DEX</th><th>Pool</th><th>Size</th><th>Cost</th></tr></thead><tbody><tr><td>pumpswap</td><td>Levent / SOL</td><td class="n">$1.8K</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>lptp / SOL</td><td class="n">$524</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>JIM / SOL</td><td class="n">$337</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>buzz / SOL</td><td class="n">$321</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>kittylick / SOL</td><td class="n">$276</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>goldinu / SOL</td><td class="n">$238</td><td class="n">19.92%</td></tr><tr><td>stonkfun</td><td>ABTC / WBTC</td><td class="n">$205</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>buzz / SOL</td><td class="n">$197</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>CHAROC / SOL</td><td class="n">$172</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>test / SOL</td><td class="n">$169</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>KRAY / SOL</td><td class="n">$166</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>CMB / SOL</td><td class="n">$165</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>trench / SOL</td><td class="n">$150</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>SWEEN / SOL</td><td class="n">$101</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>SXSN / SOL</td><td class="n">$68</td><td class="n">19.92%</td></tr><tr><td>pump-fun</td><td>GT$$$$$AA / SOL</td><td class="n">$62</td><td class="n">19.92%</td></tr></tbody></table>
+ <h2>Largest position under a given cost</h2>
+ <table><thead><tr><th>Cost</th><th>Single pool</th><th>All pools</th></tr></thead><tbody><tr><td>1.00%</td><td class="n">$75</td><td class="n">$203</td></tr><tr><td>2.00%</td><td class="n">$152</td><td class="n">$410</td></tr><tr><td>5.00%</td><td class="n">$391</td><td class="n">$1.1K</td></tr></tbody></table>
+ <h2>Pools</h2>
+ <table><thead><tr><th>DEX</th><th>Pool</th><th>Depth</th><th>24h volume</th></tr></thead><tbody><tr><td>pumpswap</td><td>Levent / SOL</td><td class="n">$14.9K</td><td class="n">$330</td></tr><tr><td>pump-fun</td><td>lptp / SOL</td><td class="n">$4.2K</td><td class="n">$257</td></tr><tr><td>pump-fun</td><td>JIM / SOL</td><td class="n">$2.7K</td><td class="n">$2.0K</td></tr><tr><td>pump-fun</td><td>buzz / SOL</td><td class="n">$2.6K</td><td class="n">$269</td></tr><tr><td>pump-fun</td><td>kittylick / SOL</td><td class="n">$2.2K</td><td class="n">$62</td></tr><tr><td>pump-fun</td><td>goldinu / SOL</td><td class="n">$1.9K</td><td class="n">$54</td></tr><tr><td>stonkfun</td><td>ABTC / WBTC</td><td class="n">$1.6K</td><td class="n">$3.3K</td></tr><tr><td>pump-fun</td><td>buzz / SOL</td><td class="n">$1.6K</td><td class="n">$38</td></tr><tr><td>pump-fun</td><td>CHAROC / SOL</td><td class="n">$1.4K</td><td class="n">$201</td></tr><tr><td>pump-fun</td><td>test / SOL</td><td class="n">$1.4K</td><td class="n">$32</td></tr></tbody></table>
+ <footer>Constant-product model: selling s into a pool of depth L returns L*s/(L+2s). Data from GeckoTerminal pool reserves. Not financial advice.</footer>
+</div></body></html>
